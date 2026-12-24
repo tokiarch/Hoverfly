@@ -6,6 +6,11 @@ Hoverfly is a Grasshopper plug-in that lets you hover and click previews directl
 
 By Md Toki Tazwar. Free, for Rhino 8 and Rhino 9 on Windows.
 
+[![Download for Rhino 9](https://img.shields.io/badge/Download%20for%20Rhino%209-2463EB?style=for-the-badge)](https://github.com/tokiarch/Hoverfly/releases/download/v0.1.5/Hoverfly-0.1.5-Rhino9.gha)
+[![Download for Rhino 8](https://img.shields.io/badge/Download%20for%20Rhino%208-2463EB?style=for-the-badge)](https://github.com/tokiarch/Hoverfly/releases/download/v0.1.5/Hoverfly-0.1.5-Rhino8.gha)
+
+**Easiest:** type `PackageManager` in Rhino, search for Hoverfly, click Install and restart Rhino. If you download the file instead, follow the steps under [Installation](#installation).
+
 ![Hovering an item with HoverList](images/1-HoverList-hover.png)
 
 ## HoverList
