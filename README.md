@@ -57,3 +57,5 @@ Place it on the canvas. No wires are needed.
 ## Licence
 
 Proprietary and free to use. The source code is not included here. Copyright (c) 2026 Md Toki Tazwar.
+
+Built with the help of Claude, an AI model by Anthropic.
